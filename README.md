@@ -4,6 +4,17 @@ A production-ready, AI-native memory match game built with **Next.js 15**. Every
 
 Enter any theme — *cute space animals*, *cyberpunk cities*, *underwater steampunk* — and play a unique 4×4, 4×6, or 6×6 board in seconds.
 
+### Demo & Screenshots
+
+https://github.com/user-attachments/assets/b615d30e-970d-4735-beeb-5838b11b6578
+
+<img width="1218" height="1174" alt="Screenshot at Jul 15 20-54-18" src="https://github.com/user-attachments/assets/55a8e832-ff37-42f6-8369-4f9c64b4d1ee" />
+<img width="3274" height="2400" alt="screencapture-localhost-3001-2026-07-15-20_54_48" src="https://github.com/user-attachments/assets/5fc897c3-eab7-47a0-8111-b7fa280d74a2" />
+<img width="3274" height="2400" alt="screencapture-localhost-3001-2026-07-15-20_54_59" src="https://github.com/user-attachments/assets/f02fa417-7faa-46b8-af90-41eae92f781f" />
+<img width="3274" height="2400" alt="screencapture-localhost-3001-2026-07-15-20_55_13" src="https://github.com/user-attachments/assets/4c2acedb-4188-4258-9bf3-eae27e372323" />
+<img width="3274" height="2400" alt="screencapture-localhost-3001-2026-07-15-20_56_38" src="https://github.com/user-attachments/assets/03b4d1b6-65ab-43e8-9243-4d0190a288c7" />
+<img width="3274" height="2400" alt="screencapture-localhost-3001-2026-07-15-20_56_49" src="https://github.com/user-attachments/assets/d9454079-e700-4347-acfa-2b6099c201c6" />
+
 ---
 
 ## Table of Contents
@@ -175,10 +186,6 @@ memory-match/
 │       ├── game-utils.ts
 │       ├── storage.ts
 │       └── sounds.ts
-├── docs/
-│   ├── technical-blog.md
-│   ├── x-thread.md
-│   └── linkedin-post.md
 ├── .env.example
 └── package.json
 ```
